@@ -9,7 +9,7 @@ document.querySelector('#formulario-login').addEventListener('submit', async (e)
     // Inicia el bloque try-catch para manejar el flujo de éxito y capturar errores de red o validación
     try {
         // Realiza una petición asíncrona (fetch) hacia la ruta de login de tu API en Node.js
-        const res = await fetch('http://localhost:4000/api/usuarios/login', {
+        const res = await fetch('https://caso1-matriculas.onrender.com/api/usuarios/login', {
             method: 'POST', // Define el método de envío como POST para enviar datos sensibles
             headers: { 'Content-Type': 'application/json' }, // Indica al servidor que el cuerpo es un JSON
             body: JSON.stringify({
